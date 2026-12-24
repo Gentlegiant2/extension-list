@@ -2,5 +2,6 @@
   { "repo": "area-fullscreen", "id": "area-fullscreen@extension" },
   { "repo": "webp-gallery", "id": "webp-gallery@local" },
   { "repo": "loop-master-hidden", "id": "loop-master-hidden@local" },
-  { "repo": "framegen-slowmo", "id": "framegen-slowmo@local", "private": true }
+  { "repo": "framegen-slowmo", "id": "framegen-slowmo@local", "private": true },
+  { "repo": "video-download", "id": "send-to-ovd@local" }
 ]
